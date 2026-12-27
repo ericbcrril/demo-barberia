@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 import { cspPlugin, preloadAppPlugin, serviceWorkerPlugin } from './build/plugins.ts';
 
 export default defineConfig({
-  base: '/demo-barbier/',
+  base: process.env.NETLIFY === 'true' ? '/' : '/demo-barbier/',
   plugins: [react(), cspPlugin(), preloadAppPlugin(), serviceWorkerPlugin((f) => !/(-960|-1600)\.webp$|og\.jpg$|robots\.txt$/.test(f))],
   build: { target: 'es2022', sourcemap: false, assetsInlineLimit: 0 },
   test: {
