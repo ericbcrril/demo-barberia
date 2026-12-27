@@ -42,7 +42,7 @@ export function App() {
             <a className="faro-button" href="#reservar">Reservar una cita <span aria-hidden="true">→</span></a>
             <p className="faro-small">Lun–Sáb · 10:00 a 19:00 · Ubicación de muestra</p>
           </div>
-          <img className="faro-hero-art" src="/images/barberia.webp" alt="Barbero cortando el cabello a un cliente" width={1024} height={684} loading="eager" />
+          <img className="faro-hero-art" src={`${import.meta.env.BASE_URL}images/barberia.webp`} alt="Barbero cortando el cabello a un cliente" width={1024} height={684} loading="eager" />
         </section>
 
         <section id="servicios" className="faro-section">
