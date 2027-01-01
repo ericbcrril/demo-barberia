@@ -1,15 +1,14 @@
 {
-  "name": "Maison Corbin · Barbier",
-  "short_name": "Corbin",
-  "description": "Réservation en ligne et espace équipe (démo).",
-  "lang": "fr",
+  "name": "Barbería El Faro · Demo BuboLabs",
+  "short_name": "El Faro",
+  "description": "Demo ficticia de barbería con servicios y reserva de prueba.",
+  "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#11100e",
-  "theme_color": "#11100e",
+  "background_color": "#f5f0e6",
+  "theme_color": "#041a1d",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }

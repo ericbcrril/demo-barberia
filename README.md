@@ -1,9 +1,10 @@
 # Barbería El Faro — demo BuboLabs
 
-- Muestra servicios en MXN y una reserva de cita funcional en frontend por pasos.
-- Servicio que ilustra: sitio web de negocio con reservas, desde $249 USD.
-- Negocio, agenda y horarios de muestra son ficticios; no se envían ni guardan datos.
-- Instala dependencias con `npm ci`, inicia con `npm run dev` y valida con `npm run build`.
-- Para publicar gratis, conecta esta carpeta a Netlify o Vercel y usa `npm run build`.
-- La confirmación es local y no representa una cita real; el mapa es solo un placeholder.
-- Adaptación de demo-barbier con licencia MIT; se conserva `LICENSE` y sus avisos originales.
+Demo responsive para presentar un sitio de barbería con catálogo de servicios, equipo y reserva por pasos.
+
+- Servicio ilustrado: sitio web de negocio con reservas, desde $249 USD.
+- El negocio, el equipo, los precios, la agenda y la ubicación son ficticios.
+- La reserva se valida en el navegador; no se envían ni conservan datos personales.
+- Requiere Node.js 22 o superior. Instala con `npm ci`, inicia con `npm run dev` y valida con `npm run build`.
+- El despliegue de esta demo debe conservar la ruta base `/demo-barbier/` configurada en Vite.
+- Adaptación de `demo-barbier` con licencia MIT; se conservan `LICENSE` y los avisos originales.

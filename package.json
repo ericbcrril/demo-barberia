@@ -2,7 +2,7 @@
   "name": "demo-barbier",
   "private": true,
   "version": "2.0.0",
-  "description": "Maison Corbin: barber shop website with online booking, staff agenda and live updates (demo).",
+  "description": "Demo BuboLabs de Barbería El Faro con servicios ficticios y reserva local.",
   "type": "module",
   "license": "MIT",
   "author": "Mohamed Zineddine Barkat",
